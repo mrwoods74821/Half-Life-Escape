@@ -1,0 +1,14 @@
+"lightmappedGeneric"
+{
+	"$basetexture" "halflife/+0~metalstch2"
+	"$surfaceprop" "computer"
+	"$selfillum" 1
+	"Proxies"
+	{
+		"ToggleTexture"
+		{
+			"toggletexturevar" "$basetexture"
+			"toggletextureframenumvar" "$frame"
+		}
+	}
+}

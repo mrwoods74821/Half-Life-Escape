@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "rp_laboratory/postal"
+	"$surfaceprop" "Concrete_Block"
+}

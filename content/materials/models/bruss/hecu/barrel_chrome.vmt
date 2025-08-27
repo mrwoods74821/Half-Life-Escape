@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU/barrel_chrome"
+	"$halflambert" 1
+}

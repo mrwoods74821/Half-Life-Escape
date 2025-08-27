@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/classic/shotgunheadgoggletrim"
+	"$halflambert" 1
+}

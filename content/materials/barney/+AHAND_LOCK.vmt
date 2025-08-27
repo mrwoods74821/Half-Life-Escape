@@ -1,0 +1,13 @@
+"LightmappedGeneric"
+{
+	"$surfaceprop" "glass"
+	"$basetexture" "barney/+AHAND_LOCK"
+	"Proxies"
+	{
+		"ToggleTexture"
+		{
+			"toggletexturevar" "$basetexture"
+			"toggletextureframenumvar" "$frame"
+		}
+	}
+}

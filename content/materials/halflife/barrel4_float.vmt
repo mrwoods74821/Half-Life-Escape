@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmapPlusMaskedSphericalEnvMap
+	"$basetexture" "halflife/barrel4"
+	"$surfaceprop" "cardboard"
+	"%compilenodraw" 1
+}

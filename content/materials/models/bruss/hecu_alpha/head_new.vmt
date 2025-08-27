@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU_Alpha/head_new"
+	"$halflambert" 1
+}

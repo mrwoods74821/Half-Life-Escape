@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "decals/goldsrc_shot5"
+	"$translucent" 1
+	"$decal" 1
+	"$decalscale" 1
+}

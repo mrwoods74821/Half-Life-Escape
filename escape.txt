@@ -1,0 +1,11 @@
+"escape"
+{
+	"base"			"sandbox"
+	"title"			"Ordinance Escape"
+	"description"	"A gamemode inspired off of Abiotic Factor and SCP Secret Laboratory, where players must escape a facility while avoiding various dangers."
+	"author"		"Project Ordinance"
+	"version"		"1.0"
+	"maps"			"^escape_"
+	"menusystem"	"1"
+	"workshopid"	""
+}

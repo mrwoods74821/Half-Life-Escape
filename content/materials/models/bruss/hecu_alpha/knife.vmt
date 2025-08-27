@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU_Alpha/knife"
+	"$halflambert" 1
+}

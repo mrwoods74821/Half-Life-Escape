@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "halflife/-1lab5_c1"
+	"$surfaceprop" "metal"
+}

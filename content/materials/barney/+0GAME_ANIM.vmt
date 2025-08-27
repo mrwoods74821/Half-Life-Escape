@@ -1,0 +1,14 @@
+"LightmappedGeneric"
+{
+	"$surfaceprop" "glass"
+	"$basetexture" "barney/+0GAME_ANIM"
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedTextureVar" "$basetexture"
+			"animatedTextureFrameNumVar" "$frame"
+			"animatedTextureFrameRate" "10"
+		}
+	}
+}

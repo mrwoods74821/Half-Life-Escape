@@ -1,0 +1,13 @@
+"LightmappedGeneric"
+{
+	"$surfaceprop" "metal"
+	"$basetexture" "barney/+0~BA_ELEV2"
+	"Proxies"
+	{
+		"ToggleTexture"
+		{
+			"toggletexturevar" "$basetexture"
+			"toggletextureframenumvar" "$frame"
+		}
+	}
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU/face_masknomask"
+	"$halflambert" 1
+}

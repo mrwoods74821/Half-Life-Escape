@@ -1,0 +1,13 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "halflife/+0~fifts_lght01"
+	"$surfaceprop" "glass"
+	"Proxies"
+	{
+		"ToggleTexture"
+		{
+			"toggletexturevar" "$basetexture"
+			"toggletextureframenumvar" "$frame"
+		}
+	}
+}

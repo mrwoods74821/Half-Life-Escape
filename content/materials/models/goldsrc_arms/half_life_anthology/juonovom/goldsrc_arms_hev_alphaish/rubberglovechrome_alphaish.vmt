@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+	$envmap "models/goldsrc_arms/half_life_anthology/juonovom/goldsrc_arms_hev_alphaish/rubberglovechrome_alphaish"
+
+	$envmapmode 1
+	$envmapsphere 1
+	$multipass 1
+}

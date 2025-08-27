@@ -1,0 +1,12 @@
+"UnlitGeneric"
+{
+	// Original shader: basetexture
+	"$basetexture" "halflife/scroll_conv3"
+	"Proxies"
+	{
+		"ConveyorScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+		}
+	}
+}

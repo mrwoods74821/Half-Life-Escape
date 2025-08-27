@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/classic/face2"
+	"$halflambert" 1
+}

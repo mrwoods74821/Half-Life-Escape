@@ -1,0 +1,5 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "halflife/out_snd2b"
+	"$basetexture2" "halflife/out_snd2c"
+}

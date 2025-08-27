@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	// Original shader: WorldAdditiveTransCubicEnvMapWithMaskedTexture
+	"$basetexture" "halflife/glass_c2a4f03"
+	"$surfaceprop" "glass"
+}

@@ -1,0 +1,19 @@
+//"LightmappedGeneric"
+"DecalModulate"
+{	
+	"$translucent" 1
+	"$basetexture" "decals/yblood6"
+	"$decalscale" "0.4"
+	"$decalscalevariation" "0.5"
+	"$decal" 1
+    // "$model" 1  
+
+}
+
+
+
+
+
+
+
+

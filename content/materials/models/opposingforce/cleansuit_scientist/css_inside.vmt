@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/OpposingForce/Cleansuit_scientist/css_inside"
+	"$selfillum" "1"
+}

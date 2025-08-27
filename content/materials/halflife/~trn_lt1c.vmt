@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "halflife/~trn_lt1c"
+	"$surfaceprop" "glass"
+}

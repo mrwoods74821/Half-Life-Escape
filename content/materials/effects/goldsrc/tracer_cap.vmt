@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/goldsrc/tracer_cap"
+	"$additive" 1
+}

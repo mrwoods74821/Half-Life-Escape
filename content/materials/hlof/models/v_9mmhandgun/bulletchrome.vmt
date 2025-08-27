@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+"$basetexture" "hlof\models\v_9mmhandgun\bulletCHROME"
+"$envmap" "env_cubemap"
+"$envmaptint" "[ 1 1 0.5 ]"
+}

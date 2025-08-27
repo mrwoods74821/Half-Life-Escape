@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+"$basetexture" "effects\goldsrc\exit1"
+"$translucent" "1"
+"$additive" "1"
+}

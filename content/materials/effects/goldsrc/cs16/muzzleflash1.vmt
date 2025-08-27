@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "vp_parallel_oriented"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "effects/goldsrc/cs16/muzzleflash1"
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+	"$additive"		"1"
+
+}

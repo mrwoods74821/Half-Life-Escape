@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "halflife/c0a0yellow"
+	"$additive" 1
+}

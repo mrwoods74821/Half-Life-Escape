@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	// Original shader: BaseTextureALphaBlend
+	"$basetexture" "halflife/!c3a1bw00"
+	"$alphatest" 1
+	"%compilewater" 1
+	"$surfaceprop" "water"
+}

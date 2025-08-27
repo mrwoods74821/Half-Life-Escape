@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU/BX_Foot_Btm1"
+	"$halflambert" 1
+}

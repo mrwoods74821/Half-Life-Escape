@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "vp_parallel_oriented"
+	"$nolod" 1
+	"$translucent" 1
+	"$basetexture" "vj_hl/sprites/bloodexplosion"
+}

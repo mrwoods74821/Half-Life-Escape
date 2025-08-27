@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+"$basetexture" "hlof\models\v_penguin\penguin_reference"
+$bumpmap 		"hlof\models\v_penguin\penguin_referencen"
+$normalmapalphaenvmapmask	1
+$normalmapalphaphongmask    	1
+
+}

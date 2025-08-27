@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/hlew_pm/scientists/surveymember/survey_colorable"
+
+
+	"$blendtintbybasealpha" "1"
+	"$blendtintcoloroverbase" "0"
+    
+	Proxies
+	{
+		PlayerColor
+		{
+			resultVar	$color2
+			default		1 0 0
+		}
+	}
+}

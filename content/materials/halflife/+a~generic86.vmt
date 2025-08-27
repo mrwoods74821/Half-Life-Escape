@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "halflife/+a~generic86"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+}

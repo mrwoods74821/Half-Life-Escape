@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "barney/WALL_BRICK_DRK_"
+	"$surfaceprop" "concrete"
+}

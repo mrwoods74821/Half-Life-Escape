@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmapPlusMaskedCubicEnvMap
+	"$basetexture" "halflife/lab1_flr5c"
+	"$surfaceprop" "tile"
+}

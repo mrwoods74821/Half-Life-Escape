@@ -1,0 +1,19 @@
+"UnlitGeneric"
+{
+	"$basetexture"	"effects/goldsrc/sparks_impact"
+	"$basetexturetransform"	"center .5 .5 scale 1 1 rotate 90  translate 0 0"
+	"$additive"	1
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+
+"Proxies"
+   {
+      "AnimatedTexture"
+      {
+         "animatedtexturevar" "$basetexture"
+         "animatedtextureframenumvar" "$frame"
+         "animatedtextureframerate" "25"
+      }
+   }
+
+}

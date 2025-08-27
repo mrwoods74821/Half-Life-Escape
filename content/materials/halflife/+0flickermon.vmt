@@ -1,0 +1,14 @@
+"UnlitGeneric"
+{
+	"$basetexture" "halflife/+0flickermon"
+	"$surfaceprop" "computer"
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 12
+		}
+	}
+}

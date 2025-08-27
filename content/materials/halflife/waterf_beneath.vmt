@@ -1,0 +1,15 @@
+"UnlitGeneric"
+{
+	// Original shader: basetexture
+	"$basetexture" "halflife/waterf"
+//	"$bottommaterial" "halflife/waterf_beneath"
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" 3.00
+			"texturescrollangle" 270.00
+		}
+	}
+}

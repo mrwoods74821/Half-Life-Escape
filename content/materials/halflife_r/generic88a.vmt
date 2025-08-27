@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmapPlusMaskedSphericalEnvMap
+	"$basetexture" "halflife/generic107"
+	"$surfaceprop" "computer"
+	"$selfillum" "1"
+}

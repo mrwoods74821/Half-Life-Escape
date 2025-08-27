@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "models/gore/hblood4"
+                 "$decal" 1
+$translucent 1
+	"$Size"		"256 256"
+	"$decalscale" 	0.50
+}

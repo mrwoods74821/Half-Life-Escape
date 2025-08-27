@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/classic/filterside"
+	"$halflambert" 1
+}

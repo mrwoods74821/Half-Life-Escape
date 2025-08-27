@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+"$basetexture" "hlof\models\v_9mmhandgun\chrome_black"
+"$envmap" "env_cubemap"
+"$envmaptint" "[ 0.5 0.5 0.5 ]"
+"$envmapsaturation" "0"
+}

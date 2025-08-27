@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+"$basetexture" "effects\goldsrc\tinyspit"
+"$color" "{150 255 0}"
+"$translucent" "1"
+"$additive" "1"
+}

@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "vp_parallel_oriented"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "effects/goldsrc/hl1/xsmoke1"
+}

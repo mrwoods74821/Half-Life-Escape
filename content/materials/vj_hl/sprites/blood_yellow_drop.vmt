@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "vp_parallel_oriented"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$nolod" 1
+	"$translucent" 1
+	"$basetexture" "vj_hl/sprites/blood_yellow_drop"
+}

@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+"$basetexture" "hlof\sprites\spore_exp_01"
+"$translucent" "1"
+"$additive" "1"
+}

@@ -1,0 +1,10 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "models/gore/hblood1"
+                 "$decal" 1
+	$alphatest				1
+	$alphatestreference		0.5
+	$allowalphatocoverage	1
+	"$Size"		"256 256"
+	"$decalscale" 	0.50
+}

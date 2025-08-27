@@ -1,0 +1,18 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "parallel_upright"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "effects/goldsrc/hl1/fire"
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+	"$additive"		"1"
+"Proxies"
+   {
+      "AnimatedTexture"
+      {
+         "animatedtexturevar" "$basetexture"
+         "animatedtextureframenumvar" "$frame"
+         "animatedtextureframerate" "30"
+      }
+   }
+}

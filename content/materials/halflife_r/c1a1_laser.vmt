@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmapPlusMaskedCubicEnvMap
+	"$basetexture" "halflife/c1a1_laser"
+	"$surfaceprop" "metal"
+}

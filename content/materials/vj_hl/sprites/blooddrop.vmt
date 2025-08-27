@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vj_hl/sprites/blood_drop"
+	"$nolod" 1
+	"$translucent" 1
+	//"$alphatest" 1
+}

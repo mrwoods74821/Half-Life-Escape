@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "hlof/models/v_bgrap/view_barnacle"
+	$bumpmap 		"hlof/models/v_bgrap/view_barnaclen"
+    $normalmapalphaenvmapmask	1
+    $normalmapalphaphongmask    	1
+    $envmaptint 			"[0.14 0.14 0.14]"
+}

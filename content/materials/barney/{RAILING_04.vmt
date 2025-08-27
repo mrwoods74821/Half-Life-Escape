@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"%compilepassbullets" 1
+	"$alphatest" 1
+	"$surfaceprop" "metalgrate"
+	"$basetexture" "barney/{RAILING_04"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+"$basetexture" "hlof\models\v_displacer\silver_Chrome"
+"$envmap" "env_cubemap"
+"$envmaptint" "[ 0.75 0.75 0.75 ]"
+}

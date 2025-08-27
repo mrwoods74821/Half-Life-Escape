@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU_Alpha/wrld_python"
+	"$halflambert" 1
+}

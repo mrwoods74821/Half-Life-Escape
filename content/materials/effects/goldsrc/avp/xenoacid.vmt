@@ -1,0 +1,18 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$additive" 1
+	"$basetexture" "effects/goldsrc/avp/xenoacid"
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+"Proxies"
+   {
+      "AnimatedTexture"
+      {
+         "animatedtexturevar" "$basetexture"
+         "animatedtextureframenumvar" "$frame"
+         "animatedtextureframerate" "30"
+      }
+   }
+}

@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+	"$spriteorientation" "vp_parallel_oriented"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "effects/goldsrc/hl1/zbeam5"
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+	"$additive"		"1"
+	"$color2"		"[0.35 0.8 1]"
+}

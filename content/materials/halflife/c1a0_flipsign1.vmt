@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "halflife/c1a0_flipsign1"
+//	"$selfillum" 1
+	"$surfaceprop" "computer"
+}

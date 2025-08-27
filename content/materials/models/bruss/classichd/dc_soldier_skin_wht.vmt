@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/classichd/DC_soldier_skin_wht"
+	"$halflambert" 1
+}

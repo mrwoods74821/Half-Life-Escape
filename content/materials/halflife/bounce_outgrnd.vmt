@@ -1,0 +1,6 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "halflife/out_grnd1"
+	"$basetexture2" "halflife/-0out_rk3"
+	"$surfaceprop" "dirt"
+}

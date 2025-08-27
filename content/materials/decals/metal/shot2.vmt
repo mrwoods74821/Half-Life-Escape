@@ -1,0 +1,6 @@
+"DecalModulate"
+{
+	"$basetexture" "decals/goldsrc_shot2"
+	"$decal" 1
+	"$decalscale" 1
+}

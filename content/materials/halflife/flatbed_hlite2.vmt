@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "halflife/flatbed_hlite2"
+	"$selfillum" 1
+	"$surfaceprop" "computer"
+}

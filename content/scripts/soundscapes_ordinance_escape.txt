@@ -1,0 +1,48 @@
+"ordinance_escape.elevator"
+{
+    "playlooping"
+    {
+        "volume" "0.1"
+        "wave" "plats/elevmove2.wav"
+    }
+}
+
+"ordinance_escape.sectorc"
+{
+    "playlooping"
+    {
+        "volume" "0.1"
+        "wave" "ambience/techamb1.wav"
+    }
+
+    "playrandom"
+    {
+        "time" "30,120"
+
+        "volume" "0.1,0.2"
+        "pitch" "90,105"
+
+        "rndwave"
+        {
+            "wave" "ambience/the_horror1.wav"
+            "wave" "ambience/the_horror2.wav"
+            "wave" "ambience/the_horror3.wav"
+            "wave" "ambience/the_horror4.wav"
+        }
+    }
+
+    "playrandom"
+    {
+        "time" "10,30"
+
+        "volume" "0.3,0.4"
+        "pitch" "90,105"
+
+        "rndwave"
+        {
+            "wave" "ambience/distantmortar1.wav"
+            "wave" "ambience/distantmortar2.wav"
+            "wave" "ambience/distantmortar3.wav"
+        }
+    }
+}

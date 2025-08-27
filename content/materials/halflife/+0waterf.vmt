@@ -1,0 +1,15 @@
+"UnlitGeneric"
+{
+	// Original shader: basetexture
+	"$basetexture" "halflife/+0waterf"
+	"$surfaceprop" "water"
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 10
+		}
+	}
+}

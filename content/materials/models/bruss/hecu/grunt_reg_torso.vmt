@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Bruss/HECU/grunt_reg_torso"
+	"$halflambert" 1
+}
